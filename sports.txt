@@ -1,0 +1,7 @@
+Nobita,cricket,under-19
+suzuka,badminton,under-17
+nobita,football,under-19
+doremon,tennis,under-17
+SUZUKA,badminton,under-17
+suneo,cricket,under-19
+DOREMON,football,under-17
